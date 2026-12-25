@@ -43,8 +43,8 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-nk1vnjvR.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DmLoZUHZ.css">
+    <script src="./assets/main.js" defer></script>
+    <link rel="stylesheet" href="./assets/styles.css">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -180,23 +180,23 @@
             aria-roledescription="carousel"
             aria-label="Customer reviews"
           >
-            <blockquote class="review-card" id="review-card">
-              <p class="review-rating" id="review-rating">5 ★</p>
-              <p id="review-quote">
-                “Love this place — been going here for a while now and I don't even have to tell Amy or the other woman what I want. They know I get a straight razor shave and haircut, they have never cut me once, and they both take their time. It's hard to find a place who does what you want and does a straight razor shave.”
-              </p>
-              <footer id="review-source">Google Review</footer>
-            </blockquote>
+            <div class="review-stage" id="review-stage" aria-live="off">
+              <blockquote class="review-slide is-active" aria-roledescription="slide" aria-label="1 of 6">
+                <p class="review-rating"><span aria-hidden="true">★★★★★</span><span class="visually-hidden">5 out of 5 stars</span></p>
+                <p class="review-quote">“Love this place — been going here for a while now and I don't even have to tell Amy or the other woman what I want. They know I get a straight razor shave and haircut, they have never cut me once, and they both take their time. It's hard to find a place who does what you want and does a straight razor shave.”</p>
+                <footer class="review-source">Google Review</footer>
+              </blockquote>
+            </div>
             <div class="review-controls">
-              <button type="button" class="review-nav" id="review-prev" aria-controls="review-card">
-                Previous
+              <button type="button" class="review-nav" id="review-prev" aria-controls="review-stage" aria-label="Previous review">
+                <span aria-hidden="true">‹</span> Previous
               </button>
-              <p class="review-counter" id="review-counter">1 / 6</p>
-              <button type="button" class="review-nav" id="review-next" aria-controls="review-card">
-                Next
+              <p class="review-counter" id="review-counter" aria-live="polite" aria-atomic="true">1 / 6</p>
+              <button type="button" class="review-nav" id="review-next" aria-controls="review-stage" aria-label="Next review">
+                Next <span aria-hidden="true">›</span>
               </button>
             </div>
-            <div class="review-dots" id="review-dots" role="tablist" aria-label="Choose a review"></div>
+            <div class="review-dots" id="review-dots" role="group" aria-label="Choose a review"></div>
           </div>
           <p class="review-more">
             <a
