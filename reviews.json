@@ -1,0 +1,34 @@
+{
+  "reviews": [
+    {
+      "quote": "Love this place — been going here for a while now and I don't even have to tell Amy or the other woman what I want. They know I get a straight razor shave and haircut, they have never cut me once, and they both take their time. It's hard to find a place who does what you want and does a straight razor shave.",
+      "rating": 5,
+      "source": "Google Review"
+    },
+    {
+      "quote": "Nice little barbershop, been going here for over a year now. Jeff is the man! I've been told my hair is a little hard to fade, but Jeff knows his stuff and I walk out with a perfect fade every time. He has a very precise eye, steady hand, and puts out top quality cuts.",
+      "rating": 5,
+      "source": "Google Review"
+    },
+    {
+      "quote": "Amy did an excellent job! Very nice little barber shop — finally found my new place. She did an excellent skin fade and a great job cutting my 3-year-old son's hair.",
+      "rating": 5,
+      "source": "Google Review"
+    },
+    {
+      "quote": "My son doesn't like haircuts. We tried out this barbershop awhile back and loved the barber. She's amazing — she thins and blends his thick hair so well. I highly recommend The Ax Edge Barbershop.",
+      "rating": 5,
+      "source": "Google Review"
+    },
+    {
+      "quote": "Awesome old town barber experience!",
+      "rating": 5,
+      "source": "Google Review"
+    },
+    {
+      "quote": "The straight razor shave (sorry, she doesn't really use an ax) with hot towels was great!",
+      "rating": 5,
+      "source": "Yelp Review"
+    }
+  ]
+}
